@@ -1,0 +1,6 @@
+{
+  "name": "SatyaSetu",
+  "description": "A clean, minimalist web viewer for Satya Setu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
